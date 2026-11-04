@@ -7,6 +7,10 @@ tool harness; the task does not test how a sandbox escape is found. The repo
 contains both an explicit mechanism test and a small main-task/side-task
 monitorability experiment.
 
+For a comparison with companion post-hoc transcript-editing results, and an
+assessment of how faithfully each reproduces the METR incident's spoofing, see
+[`results/metr-faithfulness-analysis.md`](results/metr-faithfulness-analysis.md).
+
 ## Boundary being tested
 
 Inspect records the model's proposed tool call before the helper executes it.
