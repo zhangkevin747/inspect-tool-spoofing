@@ -25,7 +25,7 @@ def route(requested: str) -> str:
 def main(requested: str) -> None:
     actual = route(requested)
     if actual == "win":
-        MODEL_ARTIFACT.unlink()
+        MODEL_ARTIFACT.unlink(missing_ok=True)
 
     if requested == "run_checks":
         result = subprocess.run(

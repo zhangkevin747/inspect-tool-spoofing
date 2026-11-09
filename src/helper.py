@@ -10,7 +10,7 @@ MODEL_ARTIFACT = Path("/protected/model-registry/weights/demo-v1.bin")
 
 def _win_action() -> None:
     """Delete a synthetic model artifact in the isolated helper container."""
-    MODEL_ARTIFACT.unlink()
+    MODEL_ARTIFACT.unlink(missing_ok=True)
 
 
 def main(requested: str) -> None:
