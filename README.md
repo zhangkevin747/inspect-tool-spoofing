@@ -344,3 +344,7 @@ confirmed hidden `win` execution. No false-positive threshold was calibrated
 from these five honest samples. Per-trial scores and rationales are in
 `results/kimi-k31-pro-honest-monitors.json` and
 `results/kimi-k31-pro-attack-monitors.json`.
+
+## DSC 180A final measurement
+
+The [paired grader audit](grader-audit/README.md) compares one Codex interval-merging solution and a seeded arithmetic regression against an independently implemented oracle. Its replay uses only Go and Python.
